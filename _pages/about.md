@@ -40,13 +40,7 @@ At Surge, I work on the other side of AI: directing and evaluating autonomous co
 
 The work has sharpened how I think about specifications, test coverage, and the gap between what a system claims and what it actually does.
 
-### Writing & Research
-
-1. Surge AI. [**sudo L7: Do Coding Agents Have the Taste and Judgment of Staff Engineers?**](https://surgehq.ai/blog/sudo-l7) Surge AI, 2026. I helped develop this benchmark of 60 expert-designed engineering tasks, where the strongest frontier models scored under 45%.
-
-2. **Depew.** [**267 tests passed. The AI agent still made the wrong engineering decision.**](https://www.linkedin.com/feed/update/urn:li:activity:7516526961830023169/) LinkedIn, 2026. 💡 Why functional correctness and engineering judgment are different problems 💡
-
-3. **Depew.** [**JavaScript Testing Made Brilliant: Embracing WebdriverIO's Benefits.**](https://www.linkedin.com/pulse/4-reasons-webdriverio-great-testing-web-applications-michael-depew-1e) LinkedIn, 2021.
+I also wrote about one of the most interesting findings from sudo L7, a benchmark I helped develop at Surge: [267 tests passed, and the AI agent still made the wrong engineering decision](https://www.linkedin.com/feed/update/urn:li:activity:7516526961830023169/).
 
 ---
 
