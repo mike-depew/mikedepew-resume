@@ -1,4 +1,4 @@
-# mike-depew.github.io
+# mikedepew-resume
 
 Personal website of Michael Depew, built with Jekyll on the [academicpages](https://github.com/academicpages/academicpages.github.io) theme (itself based on Minimal Mistakes, MIT licensed; see `LICENSE`).
 

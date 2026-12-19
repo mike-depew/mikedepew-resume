@@ -12,8 +12,8 @@ title_separator          : "-"
 name                     : &name "Michael Depew"
 description              : &description "AI Evaluation Engineer and Senior iOS Engineer"
 url                      : https://mike-depew.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
-baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "mike-depew/mike-depew.github.io"
+baseurl                  : "/mikedepew-resume" # the subpath of your site, e.g. "/blog"
+repository               : "mike-depew/mikedepew-resume"
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
