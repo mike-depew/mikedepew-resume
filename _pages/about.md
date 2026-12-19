@@ -11,7 +11,9 @@ redirect_from:
 
 # About
 
-Hi! I'm Mike, a software engineer working at the intersection of **AI evaluation** and **mobile systems**. I'm currently a Senior AI Evaluation Engineer at [Surge AI](https://www.surgehq.ai/), where I design benchmarks and adversarial tasks that measure how well frontier AI coding agents actually perform on real production systems.
+Hi! I'm Mike, a software engineer working across **AI systems**, **frontier LLM evaluation**, and **mobile systems**. I'm currently a Senior AI Evaluation Engineer at [Surge AI](https://www.surgehq.ai/) and an AI Evaluation Engineer at [Snorkel AI](https://snorkel.ai/), where I design benchmarks, agent evaluations, and machine learning and security tasks used to measure and train frontier AI models.
+
+I also spend a lot of time **running models locally** with MLX, llama.cpp, and Ollama, doing LoRA fine-tuning and quantization, and building agent harnesses with tool calling and MCP.
 
 Before moving to the evaluation side of AI, I spent years building production iOS apps and AI-powered pipelines. I was a **founding engineer at Sitch**, where I built the on-device OCR library that turned raw conversation screenshots into clean, structured data for model training. I've also led iOS development at RypeTech and shipped apps used by tens of thousands of people.
 
@@ -34,9 +36,20 @@ At Surge, I work on the other side of AI: directing and evaluating autonomous co
 - Evaluated and regraded **Claude** and other coding agent trajectories, catching subtle implementation failures, unsupported claims, and production reliability risks
 - Improved benchmark quality through failure analysis, rubric calibration, reference runs, and automated validation
 
-I also do AI evaluation work at [Snorkel AI](https://snorkel.ai/), building production-style benchmarks and evaluating agents such as OpenAI Codex and Anthropic Claude on senior- and principal-level engineering challenges.
-
 The work has sharpened how I think about specifications, test coverage, and the gap between what a system claims and what it actually does.
+
+---
+
+## AI Agent Evaluation at Snorkel AI
+
+At Snorkel, I build agent evaluations and training tasks across software engineering, machine learning, and security, used to measure frontier models and help train them to be more capable and reliable.
+
+- Designed and developed **AI agent evaluation tasks** that assess the coding, reasoning, and problem-solving abilities of large language models
+- Built **machine learning tasks** and **security tasks** used to evaluate and help train models
+- Built realistic software engineering benchmarks on complex production-style codebases, including legacy Ruby on Rails apps, React, PostgreSQL, Redis, and third-party API integrations
+- Evaluated coding agents, including **OpenAI Codex** and **Anthropic Claude**, on senior- and principal-level challenges involving concurrency, distributed systems, financial transactions, and application reliability
+- Designed adversarial scenarios targeting race conditions, idempotency failures, asynchronous job processing, and inconsistent application state
+- Analyzed results to refine benchmark difficulty, scoring methodology, and task specifications
 
 ---
 
