@@ -1,5 +1,5 @@
-# Hey, I'm Mike 👋
+# mikedepew-resume
 
-This is the code behind my little corner of the internet.
+Personal website of Michael Depew.
 
-**Come say hi:** https://mike-depew.github.io/mikedepew-resume/
+Live at: https://mike-depew.github.io/mikedepew-resume/
