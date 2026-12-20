@@ -1,7 +1,5 @@
-# mikedepew-resume
+# Hey, I'm Mike 👋
 
-Personal website of Michael Depew, built with Jekyll on the [academicpages](https://github.com/academicpages/academicpages.github.io) theme (itself based on Minimal Mistakes, MIT licensed; see `LICENSE`).
+This is the code behind my little corner of the internet.
 
-Edit the homepage in `_pages/about.md` and the sidebar in `_config.yml`.
-
-Run locally: `bundle install && bundle exec jekyll serve`, then open http://localhost:4000.
+**Come say hi:** https://mike-depew.github.io/mikedepew-resume/
